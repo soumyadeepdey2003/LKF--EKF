@@ -1,0 +1,56 @@
+﻿# Build outputs
+build/
+bin/
+obj/
+Debug/
+Release/
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# CUDA build outputs
+*.cubin
+*.fatbin
+*.ptx
+*.cudafe*
+*.compute_*
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datasets and large generated files
+datasets/
+dataset/
+*.mp4
+*.avi
+*.mkv
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
