@@ -54,3 +54,11 @@ dataset/
 *.key
 credentials.json
 secrets.json
+
+# University dataset storage (keep locally, do not upload to GitHub)
+# University dataset storage
+datasets/KITTI_Tracking/
+datasets/UA_DETRAC/
+datasets/synthetic/generated/
+datasets/synthetic/results/
+build/
